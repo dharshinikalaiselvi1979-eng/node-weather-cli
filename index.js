@@ -33,7 +33,7 @@ const weatherCodes = {
  95: "Thunderstorm",
  96: "Thunderstorm with slight hail",
  99: "Thunderstorm with heavy hail",
-};
+};  
 
 async function getWeather(city) {
  try {
@@ -88,4 +88,4 @@ async function getWeather(city) {
 }
 
 getWeather(city);
-
+console.log("Fetching weather data...");
